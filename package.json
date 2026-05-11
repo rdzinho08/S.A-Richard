@@ -1,0 +1,27 @@
+{
+  "name": "s.a-richard",
+  "version": "1.0.0",
+  "description": "Legado Gaming:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rdzinho08/S.A-Richard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rdzinho08/S.A-Richard/issues"
+  },
+  "homepage": "https://github.com/rdzinho08/S.A-Richard#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

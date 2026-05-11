@@ -1,0 +1,74 @@
+ /* Configurações Gerais */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.mobile-container {
+    background: white;
+    width: 350px;
+    padding: 40px 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Cabeçalho (Desenho) */
+.header-elements {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.circle { width: 30px; height: 30px; border: 2px solid #333; border-radius: 50%; }
+.rect { width: 120px; height: 20px; border: 2px solid #333; border-radius: 5px; }
+.diamond { 
+    width: 35px; height: 35px; border: 2px solid #333; 
+    transform: rotate(45deg); margin: 0 auto 5px;
+}
+.logo-text { font-size: 12px; }
+
+/* Formulário */
+h2 { margin-bottom: 30px; color: #333; }
+.input-group { margin-bottom: 15px; }
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #333;
+    border-radius: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus { border-color: #007bff; }
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.footer-link {
+    display: block;
+    margin-top: 20px;
+    color: #666;
+    text-decoration: none;
+    font-size: 13px;
+}
