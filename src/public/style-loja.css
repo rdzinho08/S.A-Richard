@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #120c1f;
+  background-image: 
+    linear-gradient(rgba(255, 0, 128, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 128, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+  color: #ffffff;
+  font-family: 'Rajdhani', sans-serif;
+  min-height: 100vh;
+}
+
+
+.store-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background-color: #120c1f;
+  border-right: 3px solid #ff007f;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.logo {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1rem;
+  color: #00ffcc;
+  text-shadow: 2px 2px 0px #ff007f;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.menu-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.menu-btn {
+  background-color: #1a1528;
+  border: 2px solid #ff007f;
+  color: #ffffff;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.75rem;
+  padding: 0.9rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px #000;
+  transition: all 0.15s ease;
+}
+
+.menu-btn:hover, .menu-btn.active {
+  border-color: #00ffcc;
+  color: #00ffcc;
+  box-shadow: 3px 3px 0px #00ffcc;
+  transform: translate(-2px, -2px);
+}
+
+
+.main-content {
+  flex: 1;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.search-bar input {
+  width: 100%;
+  background-color: #1a1528;
+  border: 2px solid #00ffcc;
+  box-shadow: 4px 4px 0px #ff007f;
+  color: #00ffcc;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 0.8rem 1.2rem;
+  border-radius: 4px;
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: #6a5a8e;
+}
+
+.search-bar input:focus {
+  border-color: #fff200;
+  box-shadow: 4px 4px 0px #fff200;
+}
+
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+
+.game-card {
+  aspect-ratio: 1 / 1;
+  background-color: #1a1528;
+  border: 3px solid #ff007f;
+  border-radius: 12px;
+  box-shadow: 4px 4px 0px #00ffcc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 6px 6px 0px #fff200;
+  border-color: #fff200;
+}

@@ -1,25 +1,27 @@
- const express = require('express');
+const express = require('express');
 const path = require('path');
-
-const jogoRoutes = require('./routes/jogoRoutes');
-const usuarioRoutes = require('./routes/usuarioRoutes');
-
 const app = express();
+const PORT = 5500;
 
-app.use(express.json()); 
-app.use(express.urlencoded({ extended: true })); 
-app.use(express.static(path.join(__dirname, 'public'))); 
+
+app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'views')));
 
 
 app.get('/', (req, res) => {
-    res.sendFile(path.join(__dirname, 'views', 'index.html'));
+  res.sendFile(path.join(__dirname, 'views', 'index.html'));
 });
 
-app.use(jogoRoutes); 
-app.use(usuarioRoutes); 
 
-const PORT = 3000;
+app.get('/login', (req, res) => {
+  res.sendFile(path.join(__dirname, 'views', 'login.html'));
+});
+
+
+app.get('/loja', (req, res) => {
+  res.sendFile(path.join(__dirname, 'views', 'loja.html'));
+});
+
 app.listen(PORT, () => {
-    console.log(`--- Legado Gaming ---`);
-    console.log(`Servidor rodando em: http://localhost:${PORT}`);
+  console.log(`Servidor rodando em http://localhost:${PORT}`);
 });

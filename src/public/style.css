@@ -1,74 +1,130 @@
- /* Configurações Gerais */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@500;700&display=swap');
+
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #f4f7f6;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+  background-color: #120c1f;
+  background-image: 
+    linear-gradient(rgba(255, 0, 128, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 128, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+  color: #ffffff;
+  font-family: 'Rajdhani', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
-.mobile-container {
-    background: white;
-    width: 350px;
-    padding: 40px 30px;
-    border-radius: 30px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-    text-align: center;
+/* Header / Logo */
+.logo {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1.8rem;
+  color: #00ffcc;
+  text-shadow: 3px 3px 0px #ff007f;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
-/* Cabeçalho (Desenho) */
-.header-elements {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 40px;
+/* Card Principal do Formulário */
+.container {
+  background: #1a1528;
+  border: 3px solid #ff007f;
+  box-shadow: 6px 6px 0px #00ffcc;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 4px;
 }
 
-.circle { width: 30px; height: 30px; border: 2px solid #333; border-radius: 50%; }
-.rect { width: 120px; height: 20px; border: 2px solid #333; border-radius: 5px; }
-.diamond { 
-    width: 35px; height: 35px; border: 2px solid #333; 
-    transform: rotate(45deg); margin: 0 auto 5px;
+h2 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1.1rem;
+  color: #fff200;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 0px #000;
 }
-.logo-text { font-size: 12px; }
 
-/* Formulário */
-h2 { margin-bottom: 30px; color: #333; }
-.input-group { margin-bottom: 15px; }
+/* Formulário e Inputs */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
 
 input {
-    width: 100%;
-    padding: 12px 15px;
-    border: 2px solid #333;
-    border-radius: 12px;
-    outline: none;
-    transition: 0.3s;
+  background-color: #0d0914;
+  border: 2px solid #4a3e6d;
+  color: #00ffcc;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 0.8rem 1rem;
+  border-radius: 2px;
+  outline: none;
+  transition: all 0.2s ease;
 }
 
-input:focus { border-color: #007bff; }
-
-.btn-submit {
-    width: 100%;
-    padding: 12px;
-    background: #333;
-    color: white;
-    border: none;
-    border-radius: 12px;
-    cursor: pointer;
-    font-weight: 600;
+input::placeholder {
+  color: #6a5a8e;
 }
 
-.footer-link {
-    display: block;
-    margin-top: 20px;
-    color: #666;
-    text-decoration: none;
-    font-size: 13px;
+input:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 8px rgba(0, 255, 204, 0.4);
+}
+
+/* Botão de Enviar */
+button {
+  background-color: #ff007f;
+  color: #ffffff;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.85rem;
+  padding: 1rem;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  box-shadow: 3px 3px 0px #000;
+  transition: all 0.15s ease;
+}
+
+button:hover {
+  background-color: #e0006f;
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px #00ffcc;
+}
+
+button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #000;
+}
+
+/* Link Secundário */
+.link-login {
+  display: block;
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #00ffcc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: color 0.2s;
+}
+
+.link-login:hover {
+  color: #fff200;
+  text-decoration: underline;
 }
